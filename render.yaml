@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wave-santa
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SEARCH_PROVIDER
+        value: scsearch
+      - key: BOT_TOKEN
+        sync: false
+      - key: ALLOWED_IDS
+        sync: false
